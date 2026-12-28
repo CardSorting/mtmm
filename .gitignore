@@ -27,3 +27,30 @@ dist-ssr
 
 **/tempobook/dynamic/
 **/tempobook/storyboards/
+# ==============================================================================
+# Secrets & Cloudflare Hardening
+# ==============================================================================
+.env
+.env.*
+*.env
+*.env.*
+!.env.example
+.wrangler/
+**/.wrangler/
+.dev.vars
+.dev.vars.*
+**/.dev.vars
+**/.dev.vars.*
+!.dev.vars.example
+.cloudflared/
+**/.cloudflared/
+wrangler.secrets*
+wrangler-account.json
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+*firebase-adminsdk*.json
+*service-account*.json
+google-services.json
